@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mark Christopher Bana-ag | About</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; margin:0; padding:0; background:#f8f9fa; text-align:center; color:#333; }
+    nav { background:#20c997; padding:12px; }
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:600; }
+
+    .profile-pic img { width:160px; height:160px; border-radius:50%; object-fit:cover; margin-top:30px; }
+
+    h2 { color:#ff7f50; margin-top:25px; }
+    p { max-width:650px; margin:15px auto; line-height:1.6; }
+
+    /* Skill bars */
+    .skills { max-width:700px; margin:40px auto; text-align:left; }
+    .skill { margin-bottom:20px; }
+    .skill-name { font-weight:600; margin-bottom:5px; color:#20c997; }
+    .bar { background:#e0e0e0; height:18px; border-radius:10px; overflow:hidden; }
+    .bar-fill { height:100%; text-align:right; padding-right:8px; font-size:12px; font-weight:600; color:white; line-height:18px; }
+
+    .html { width:90%; background:#20c997; }
+    .css { width:80%; background:#ff7f50; }
+    .python { width:85%; background:#17a2b8; }
+    .java { width:75%; background:#6f42c1; }
+    .js { width:70%; background:#ffc107; }
+    .php { width:65%; background:#dc3545; }
+
+    .quote { margin-top:40px; font-style:italic; color:#20c997; font-weight:600; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('about') }}">About</a>
+    <a href="{{ url_for('profile') }}">Profile</a>
+  </nav>
+
+  <h2>About Me</h2>
+  <p>Hello! I'm <b>Mark Christopher Bana-ag</b>, a lifelong learner passionate about technology and creativity.  
+     My focus is on designing innovative solutions, exploring programming, and constantly improving my craft.</p>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">
+      <div class="skill-name">HTML</div>
+      <div class="bar"><div class="bar-fill html">90%</div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">CSS</div>
+      <div class="bar"><div class="bar-fill css">80%</div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">Python</div>
+      <div class="bar"><div class="bar-fill python">85%</div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">Java</div>
+      <div class="bar"><div class="bar-fill java">75%</div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">JavaScript</div>
+      <div class="bar"><div class="bar-fill js">70%</div></div>
+    </div>
+    <div class="skill">
+      <div class="skill-name">PHP</div>
+      <div class="bar"><div class="bar-fill php">65%</div></div>
+    </div>
+  </div>
+</body>
+</html>
